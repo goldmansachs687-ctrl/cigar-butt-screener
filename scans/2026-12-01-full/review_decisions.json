@@ -1,0 +1,388 @@
+{
+  "as_of": "2026-12-01",
+  "conclusion": "四家公司有可验证的后续触发点，列入观察。旧版初选的 UEIC、SHOE、NUS 经本轮复核均未晋级。",
+  "criteria": "沿用经典 NCAV 三分之二门槛，并检查逾期应收、股数和期后交易。资产型以普通股压力净值较市价至少留30%折价为目标。经营股评估跨周期、税息后且扣必要再投资的股东现金；以零增长和约10%要求回报作为研究假设，同时检查压力情景。事件型追踪可归普通股的税后净额、收款和分配安排。原件缺少执行价格、回款或合并数字时保留待核。",
+  "evidence_note": "市值按12月1日未复权常规收盘价和最近已披露股数估计，文中折价为1−市值/正净值。估值是情景测算。复核可从[新增15家公司逐项尽调](remaining_15_deep_dive.md)、[原5家尽调](deep_dive_memo.md)、[20家估值底稿](full_review_worksheets.json)、[实跑结果](full_review_validation.json)和[行情与股数登记](reviewed_quotes.csv)逐笔追溯。",
+  "issuers": [
+    {
+      "symbol": "MIND",
+      "cik": "0000926423",
+      "name": "MIND Technology",
+      "decision": "观察",
+      "business": "为海洋测绘、地震勘探等客户提供水声设备。",
+      "reason": "市值2,413万美元，普通股账面NCAV为3,650万美元，是20家中唯一通过经典三分之二门槛的一家。但基准净值2,692万、压力净值935万美元。",
+      "risk": "一笔主要来自同一客户群的逾期应收，截至报告披露仍有约1,070万美元未获到账证据。",
+      "trigger": "核对下一份季报银行回款、逾期余款和新增融资，重算压力净值。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/mind20260731_10q.htm",
+          "filed": "2026-09-09",
+          "locator": "10-Q Note 1 流动性、Note 5 存货及现金流量表"
+        }
+      ]
+    },
+    {
+      "symbol": "STRA",
+      "cik": "0001013934",
+      "name": "Strategic Education",
+      "decision": "观察",
+      "business": "经营美国成人大学、雇主学费福利平台和澳新高校。",
+      "reason": "TTM自由现金流扣股酬约1.419亿美元。采用零增长、1.10亿美元可持续现金及9.5%要求回报，普通股经营价值约11.58亿美元，略高于11.03亿美元市值。压力情景约7.27亿美元。",
+      "risk": "预收学费、招生监管和获客投入使当期现金不完全属于可长期分配的股东收益。",
+      "trigger": "连续核对扣资本开支、股酬及学费收付季节性的现金收益；只有价格或可持续现金带来足额折价才晋级。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1013934/000101393426000025/stra-20260930.htm",
+          "filed": "2026-11-05",
+          "locator": "10-Q 现金流量表、分部和收入附注"
+        }
+      ]
+    },
+    {
+      "symbol": "VHI",
+      "cik": "0000059255",
+      "name": "Valhi",
+      "decision": "观察",
+      "business": "控股钛白粉、零部件及土地开发公司。",
+      "reason": "直接持有的两笔上市股份毛值7.492亿美元，母公司市值4.260亿美元。要维持30%净折价，折价、负债、税和处置费用合计最多1.407亿美元。",
+      "risk": "至少1,670万股KRO曾为集团借款质押，截至估值日缺解除证据。剔除该批股票并计已知母公司净负债后，剩余约6.075亿美元，税费前已低于目标所需6.085亿美元。",
+      "trigger": "取得母公司逐项净债、两笔权益税基、可执行处置或向普通股分配安排。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59255/000110465926123367/vhl-20260930x10q.htm",
+          "filed": "2026-11-05",
+          "locator": "10-Q 母公司流动性、关联方及所得税"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59255/000110465926025847/vhl-20251231x10k.htm",
+          "filed": "2026-03-10",
+          "locator": "10-K Note 17、Item 15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59255/000005925526000012/vhl-20260521xdef14a.htm",
+          "filed": "2026-04-01",
+          "locator": "委托书 Guarantees Provided by Valhi to Affiliates"
+        }
+      ]
+    },
+    {
+      "symbol": "INGN",
+      "cik": "0001294133",
+      "name": "Inogen",
+      "decision": "观察",
+      "business": "生产便携式制氧设备，已出售美国氧气租赁业务。",
+      "reason": "交易确已交割，但预计对价上限约2,480万美元，分六期收取。可验证的催化剂是后续回款，签约额不能全额加入股东净值。",
+      "risk": "分期扣款或剩余制造业务持续烧钱，可能消耗出售收益。",
+      "trigger": "核对首期实收、剩余应收、过渡服务成本及剩余业务现金流。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1294133/000129413326000043/0001294133-26-000043-index.htm",
+          "filed": "2026-11-09",
+          "locator": "10-Q 流动性、持有待售及期后事项"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1294133/000129413326000040/ingn-20261030.htm",
+          "filed": "2026-11-05",
+          "locator": "8-K Item 2.01、出售协议"
+        }
+      ]
+    },
+    {
+      "symbol": "PEW",
+      "cik": "0002051380",
+      "name": "GrabAGun Digital Holdings",
+      "decision": "排除",
+      "business": "经营线上户外及枪械零售，并于10月收购批发商Camfour。",
+      "reason": "交易前市值3,906万美元、NCAV 8,401万美元。交割已动用约3,400万美元现金，原净流资失去时点可比性。",
+      "risk": "新批发业务的应收账龄、存货和承接债务尚未进入季末合并表。",
+      "trigger": "待合并资产负债表、托管与营运资本调整披露后再筛。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/pew-20260930.htm",
+          "filed": "2026-11-12",
+          "locator": "10-Q Note 14"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526432788/d832695d8k.htm",
+          "filed": "2026-10-27",
+          "locator": "8-K Items 1.01、2.01"
+        }
+      ]
+    },
+    {
+      "symbol": "HURC",
+      "cik": "0000315374",
+      "name": "Hurco Companies",
+      "decision": "排除",
+      "business": "设计和销售数控机床及控制系统。",
+      "reason": "存货是账面折价的主要来源。市值1.252亿美元，对NCAV仅折价19.2%；基准清算净值约1.125亿美元。",
+      "risk": "机床库存的处置价格和去化速度高度依赖下游资本开支。",
+      "trigger": "跟踪订单转现金、库存周转和扣资本化软件后的经营现金。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/hurc-20260731x10q.htm",
+          "filed": "2026-09-04",
+          "locator": "10-Q 资产负债表、存货政策与MD&A"
+        }
+      ]
+    },
+    {
+      "symbol": "NUS",
+      "cik": "0001021561",
+      "name": "Nu Skin Enterprises",
+      "decision": "排除",
+      "business": "通过直销渠道销售个人护理及营养产品，并经营制造业务。",
+      "reason": "账面有形资产折价明显，但压力资产值为负。前九个月经营现金扣资本开支约负3,212万美元；上年出售收益不能重复。",
+      "risk": "渠道持续萎缩时，海外现金、工厂与递延税项难以按账面转给普通股。",
+      "trigger": "核查地区销售、活跃客户和常态现金流能否同时恢复。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/ef20080545_10q.htm",
+          "filed": "2026-11-06",
+          "locator": "10-Q 分部、商誉减值、所得税及现金流量表"
+        }
+      ]
+    },
+    {
+      "symbol": "SHOE",
+      "cik": "0000895447",
+      "name": "Shoe Carnival / Shoe Station",
+      "decision": "排除",
+      "business": "在美国经营家庭鞋类零售门店及线上销售。",
+      "reason": "11月公告显示季末NCAV约1.003亿美元；三季度回购后缺可勾稽的普通股总数。基准资产净值约1,318万美元，正式估值保留待核。",
+      "risk": "缓慢去化的鞋类库存及门店租约可能先于库存变现消耗现金。",
+      "trigger": "核对下次10-Q封面股数、季末库存折价及门店重置支出。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/shoe-20260801.htm",
+          "filed": "2026-09-10",
+          "locator": "10-Q 资产负债表、股本"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526473085/shoe-20261124.htm",
+          "filed": "2026-11-24",
+          "locator": "11月24日8-K Exhibit 99.1"
+        }
+      ]
+    },
+    {
+      "symbol": "CLNE",
+      "cik": "0001368265",
+      "name": "Clean Energy Fuels",
+      "decision": "排除",
+      "business": "向车队提供天然气燃料、加注站和可再生天然气基础设施。",
+      "reason": "扣少数权益后NCAV约负1.426亿美元。九个月现金流扣设备投资为正，再计投资合伙投入后约负238万美元。",
+      "risk": "项目义务、提前赎债成本和大客户激励会先于普通股吸收价值。",
+      "trigger": "查项目公司的可上划现金、未拨投资义务、债务偿还与实际燃料利润。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+          "filed": "2026-11-05",
+          "locator": "10-Q 合伙投资、借款、客户激励及现金流量表"
+        }
+      ]
+    },
+    {
+      "symbol": "HCAT",
+      "cik": "0001636422",
+      "name": "Health Catalyst",
+      "decision": "排除",
+      "business": "向医院和医疗系统销售数据分析软件及专业服务。",
+      "reason": "Vitalware交易首笔净回款1.445亿美元，公司还动用自有资金偿还贷款。交易已入表，不能再增加一次现金。基准净值约3,202万美元，对比市值约1.020亿美元。",
+      "risk": "剥离后高毛利业务缩小，维持内部软件仍要持续投入。",
+      "trigger": "核实剩余业务自由现金、续约率及普通股返还方案。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1636422/000163642226000125/hcat-20260930.htm",
+          "filed": "2026-11-05",
+          "locator": "10-Q Notes 2、6、11、17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1636422/000163642226000091/hcat-20260731.htm",
+          "filed": "2026-08-06",
+          "locator": "8-K Item 2.01"
+        }
+      ]
+    },
+    {
+      "symbol": "CLW",
+      "cik": "0001441236",
+      "name": "Clearwater Paper",
+      "decision": "排除",
+      "business": "制造用于消费品包装的漂白纸板。",
+      "reason": "九个月自由现金流6,670万美元，应收、库存与应付三项合计释放7,120万美元。基准资产净值约1.455亿美元，市值2.883亿美元。",
+      "risk": "周期下行、纸厂大修与收紧的债务契约可能同时消耗现金。",
+      "trigger": "核对剔除营运资本释放的现金、开工率和实际契约余量。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1441236/000162828026067282/clw-20260930.htm",
+          "filed": "2026-10-26",
+          "locator": "10-Q 现金流量表、借款、承诺及MD&A"
+        }
+      ]
+    },
+    {
+      "symbol": "UEIC",
+      "cik": "0000101984",
+      "name": "Universal Electronics",
+      "decision": "排除",
+      "business": "为电视、运营商和智能家居客户提供控制器及连接方案。",
+      "reason": "市值约6,698万美元，清算基准4,063万、压力为负。TTM自由现金约720万美元，低于零增长、10%要求回报及30%折价所需的约957万美元。",
+      "risk": "客户或产品替代、库存处置和巴西关厂的现金成本可能同时恶化。",
+      "trigger": "核对关厂净节省、正常营运资金与银行契约。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/101984/000010198426000141/ueic-20260930.htm",
+          "filed": "2026-11-05",
+          "locator": "10-Q Notes 3、12、21及现金流量表"
+        }
+      ]
+    },
+    {
+      "symbol": "CRWS",
+      "cik": "0000025895",
+      "name": "Crown Crafts",
+      "decision": "排除",
+      "business": "销售婴幼儿床品、家居纺织品和授权商品。",
+      "reason": "半年现金流包含关税退款与营运资金释放。情景中扣除未来一年约200万美元合同还本后，可分配现金约负107万至负71万美元。",
+      "risk": "主要授权续期及借款偿还可能挤压已下调的股息。",
+      "trigger": "查不含关税回拨的毛利、贷款余额与许可续约。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/25895/000143774926036590/crws20260927_10q.htm",
+          "filed": "2026-11-12",
+          "locator": "10-Q 债务Note 7、毛利及现金流量表"
+        }
+      ]
+    },
+    {
+      "symbol": "RJET",
+      "cik": "0000810332",
+      "name": "Republic Airways Holdings",
+      "decision": "排除",
+      "business": "为美国大型航空公司承运支线航班，主要按运力采购协议收费。",
+      "reason": "合并后的飞机和长期合同具有价值，净处置基准约8,894万美元，远低于约9.72亿美元市值。",
+      "risk": "适航维护、机队融资和单一合作伙伴风险，会把合约收入优先分给债权人与出租人。",
+      "trigger": "确认实际飞机成交价、担保债务、机队更新资本与合并后可分配现金。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/810332/000162828026068594/rjet-20260930.htm",
+          "filed": "2026-10-30",
+          "locator": "10-Q 租赁、债务、运力采购及现金流量表"
+        }
+      ]
+    },
+    {
+      "symbol": "GIII",
+      "cik": "0000821002",
+      "name": "G-III Apparel Group",
+      "decision": "排除",
+      "business": "设计、授权和销售服装品牌，已收购Marc Jacobs。",
+      "reason": "收购后模拟合并流资减总负债仅约1,853万美元，收购前为6.289亿美元。半年现金流另含已收关税退款及利息。",
+      "risk": "整合和融资可使原报表的存货、借款及现金折价同时失真。",
+      "trigger": "取得实际合并资产负债表、净债及扣除关税退款的现金收益。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926105950/giii-20260731x10q.htm",
+          "filed": "2026-09-08",
+          "locator": "定期报告 现金流量表与期后事项"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/821002/000095014226003121/eh260856904_8ka1.htm",
+          "filed": "2026-11-18",
+          "locator": "11月18日8-K/A Exhibit 99.3"
+        }
+      ]
+    },
+    {
+      "symbol": "WGO",
+      "cik": "0000107687",
+      "name": "Winnebago Industries",
+      "decision": "排除",
+      "business": "制造房车、露营拖车与游艇。",
+      "reason": "常态普通股现金估算约6,540万美元，低于当期市值达到目标折价所需的约1.287亿美元。股东参与治理已有协议，收益释放尚待见效。",
+      "risk": "经销商库存融资回购保证名义约15.77亿美元，实际损失取决于违约与二手处置价。",
+      "trigger": "跟踪经销商去库、担保实付、维护资本与主动回购。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026066701/wgo-20260829.htm",
+          "filed": "2026-10-21",
+          "locator": "10-K 库存融资保证、现金流量表、Item 5"
+        }
+      ]
+    },
+    {
+      "symbol": "MED",
+      "cik": "0000910329",
+      "name": "Medifast",
+      "decision": "排除",
+      "business": "通过OPTAVIA教练渠道销售体重管理产品与服务。",
+      "reason": "部分证券具有较好流动性，但基准净值约1.230亿美元，压力约7,253万美元，低于约1.327亿美元市值；历史高额分红不能代表现有股东收益。",
+      "risk": "教练流失及转型营销投入持续消耗现金证券。",
+      "trigger": "核对活跃创收教练数、单教练收入、非受限证券和季度现金消耗。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/910329/000162828026067165/med-20260930.htm",
+          "filed": "2026-10-26",
+          "locator": "10-Q 教练经营指标、投资证券及现金流量表"
+        }
+      ]
+    },
+    {
+      "symbol": "SD",
+      "cik": "0001349436",
+      "name": "SandRidge Energy",
+      "decision": "排除",
+      "business": "在美国开采油气并收购生产井权。",
+      "reason": "九个月收购前FCF年化约4,348万美元。零增长、按10%要求回报约值4.348亿美元，尚低于4.624亿美元市值。",
+      "risk": "为替代衰减储量持续投资，加上弃井超支，可能吃掉现金股息的覆盖。",
+      "trigger": "查同井产量、维持资本与实际弃井费用。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1349436/000162828026071179/sd-20260930.htm",
+          "filed": "2026-11-05",
+          "locator": "10-Q Notes 4、5、7及现金流量表"
+        }
+      ]
+    },
+    {
+      "symbol": "IPI",
+      "cik": "0001421461",
+      "name": "Intrepid Potash",
+      "decision": "排除",
+      "business": "开采钾肥和Trio复合矿肥，并经营水资源等业务。",
+      "reason": "水权与矿产提供资产线索，但缺少可执行处置价格。基准资产约1.133亿美元，压力约负3,173万美元，对比约4.214亿美元市值。",
+      "risk": "肥价回落、矿区维持资本和关闭修复义务会压缩股东现金。",
+      "trigger": "按吨核对实现价格、现金成本、维持资本和任何有约束的资产交易。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1421461/000142146126000028/ipi-20260930.htm",
+          "filed": "2026-11-04",
+          "locator": "10-Q 分部、资产退休义务与现金流量表"
+        }
+      ]
+    },
+    {
+      "symbol": "SND",
+      "cik": "0001529628",
+      "name": "Smart Sand",
+      "decision": "排除",
+      "business": "生产压裂砂并提供矿山至井场的运输和配送。",
+      "reason": "公司确实在11月回购52.32万股并支付约248万美元，但以现金购回同样减少净资产。基准资产净值约3,276万美元，市值约2.006亿美元（最近披露股数口径）。",
+      "risk": "运费、设备维护、复垦和大客户订单波动，可能吞噬表面自由现金。",
+      "trigger": "核对回购后实际股数、单位贡献毛利及全部现金和融资设备开支。",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962826000115/snd-20260930.htm",
+          "filed": "2026-11-10",
+          "locator": "10-Q 现金流量表、复垦及资本开支"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962826000120/snd-20261125.htm",
+          "filed": "2026-11-30",
+          "locator": "11月30日8-K 回购"
+        }
+      ]
+    }
+  ]
+}

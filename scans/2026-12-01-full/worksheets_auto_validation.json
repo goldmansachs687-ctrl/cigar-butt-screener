@@ -1,0 +1,2683 @@
+{
+  "version": 1,
+  "as_of": "2026-12-01",
+  "cutoff": "local market end of day",
+  "input_sha256": "4bf75199495b17ee03599bc9ebf477016f9b1a20b21f827603d545df2316b3be",
+  "min_discount": "0.30",
+  "max_age_days": 180,
+  "issuer_count": 6,
+  "route_counts": {
+    "post_period_mna_pending": 2,
+    "incomplete": 3,
+    "no_match": 7
+  },
+  "incomplete_issuer_count": 0,
+  "results": [
+    {
+      "issuer": "PEW / CIK 0002051380",
+      "routes": {
+        "ncav": {
+          "open_items": [
+            "核对 2026-11-10 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。"
+          ],
+          "status": "post_period_mna_pending",
+          "post_period_mna": [
+            {
+              "id": "0001193125-26-432788",
+              "filed": "2026-10-27",
+              "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526432788/d832695d8k.htm",
+              "direction": "acquisition"
+            }
+          ],
+          "reason": "Update affected statement balances before using a liquidation estimate."
+        },
+        "asset": {
+          "open_items": [
+            "核对 2026-11-10 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。",
+            "核对资产回收、税费、现金消耗和表外索偿。"
+          ],
+          "status": "post_period_mna_pending",
+          "post_period_mna": [
+            {
+              "id": "0001193125-26-432788",
+              "filed": "2026-10-27",
+              "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526432788/d832695d8k.htm",
+              "direction": "acquisition"
+            }
+          ],
+          "reason": "Update affected statement balances before using a liquidation estimate."
+        }
+      },
+      "review": "not_human_verified",
+      "currency": "USD",
+      "period_end": "2026-09-30",
+      "audit": {
+        "equity.PEW.shares": {
+          "v": "29592652",
+          "unit": "shares",
+          "src": "shares"
+        },
+        "equity.PEW.close": {
+          "v": "1.32",
+          "unit": "USD/share",
+          "src": "close"
+        }
+      },
+      "sources": {
+        "shares": {
+          "kind": "filing",
+          "observed": "2026-11-10",
+          "available": "2026-11-12",
+          "locator": "已披露普通股股数",
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/0001193125-26-458395-index.htm"
+        },
+        "close": {
+          "kind": "raw_close",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "估值日未复权常规收盘价",
+          "url": "archive:scans/_market_cache/yahoo/2026-12-01/PEW.json",
+          "sha256": "b1228c93366ed5c22607cc17aa99c109b83bae81f652d2de66f5ea6a1536b4fe"
+        },
+        "current-assets": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-12",
+          "locator": "0001193125-26-458395 · AssetsCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/0001193125-26-458395-index.htm"
+        },
+        "total-liabilities": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-12",
+          "locator": "0001193125-26-458395 · Liabilities",
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/0001193125-26-458395-index.htm"
+        },
+        "reported-cash_and_short_term_investments": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-12",
+          "locator": "0001193125-26-458395 合并资产负债表。CashAndCashEquivalentsAtCarryingValue，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/0001193125-26-458395-index.htm"
+        },
+        "recovery-cash_and_short_term_investments": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-cash_and_short_term_investments",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 1／.95，需核实权属、限制和回收率。"
+        },
+        "reported-inventory": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-12",
+          "locator": "0001193125-26-458395 合并资产负债表。InventoryNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/0001193125-26-458395-index.htm"
+        },
+        "recovery-inventory": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-inventory",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .50／.25，需核实权属、限制和回收率。"
+        },
+        "reported-other_current_assets": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-12",
+          "locator": "0001193125-26-458395 合并资产负债表。AssetsCurrent 减已单列流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/0001193125-26-458395-index.htm"
+        },
+        "recovery-other_current_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_current_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .30／.10，需核实权属、限制和回收率。"
+        },
+        "reported-property_plant_equipment": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-12",
+          "locator": "0001193125-26-458395 合并资产负债表。PropertyPlantAndEquipmentNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/0001193125-26-458395-index.htm"
+        },
+        "recovery-property_plant_equipment": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-property_plant_equipment",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .40／.20，需核实权属、限制和回收率。"
+        },
+        "reported-intangibles": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-12",
+          "locator": "0001193125-26-458395 合并资产负债表。FiniteLivedIntangibleAssetsNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/0001193125-26-458395-index.htm"
+        },
+        "recovery-intangibles": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-intangibles",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "reported-other_noncurrent_assets": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-12",
+          "locator": "0001193125-26-458395 合并资产负债表。Assets 减 AssetsCurrent 及已单列非流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/2051380/000119312526458395/0001193125-26-458395-index.htm"
+        },
+        "recovery-other_noncurrent_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_noncurrent_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "deduction-preferred": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-preferred",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "优先额与账面值取高。缺签暂按零，核对索偿。"
+        },
+        "deduction-outside_interests": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-outside_interests",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "两类已见少数权益取高，缺签暂按零。"
+        },
+        "deduction-incremental_tax": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-incremental_tax",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 1%／2% 计增量税。"
+        },
+        "deduction-disposal_cost": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-disposal_cost",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 2%／5% 计处置费。"
+        },
+        "deduction-cash_burn": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-cash_burn",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "年化烧钱 × 3／6 个月。正 FCF 按零消耗。"
+        },
+        "deduction-other_claims": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-other_claims",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按总资产 1%／3% 计未入账索偿。"
+        }
+      },
+      "market_cap": "39062300.64",
+      "market_cap_basis": "estimated_from_prior_disclosed_share_counts"
+    },
+    {
+      "issuer": "MIND / CIK 0000926423",
+      "routes": {
+        "ncav": {
+          "open_items": [
+            "核对 2026-09-08 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。"
+          ],
+          "reported_ncav": "36497000",
+          "status": "incomplete",
+          "reason": "ncav.preferred: missing preferred"
+        },
+        "asset": {
+          "open_items": [
+            "核对 2026-09-08 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。",
+            "核对资产回收、税费、现金消耗和表外索偿。"
+          ],
+          "asset_bridge": [
+            {
+              "id": "cash_and_short_term_investments",
+              "base": "15758000",
+              "stress": "14970100.00"
+            },
+            {
+              "id": "receivables",
+              "base": "11275500.00",
+              "stress": "7517000.00"
+            },
+            {
+              "id": "inventory",
+              "base": "5263000.00",
+              "stress": "2631500.00"
+            },
+            {
+              "id": "other_current_assets",
+              "base": "460800.00",
+              "stress": "153600.00"
+            },
+            {
+              "id": "property_plant_equipment",
+              "base": "465200.00",
+              "stress": "232600.00"
+            },
+            {
+              "id": "intangibles",
+              "base": "0",
+              "stress": "0"
+            },
+            {
+              "id": "other_noncurrent_assets",
+              "base": "0",
+              "stress": "0"
+            }
+          ],
+          "deduction_bridge": {
+            "liabilities": {
+              "base": "6357000",
+              "stress": "6357000"
+            },
+            "preferred": {
+              "base": "0",
+              "stress": "0"
+            },
+            "outside_interests": {
+              "base": "0",
+              "stress": "0"
+            },
+            "incremental_tax": {
+              "base": "332225.0000",
+              "stress": "664450.0000"
+            },
+            "disposal_cost": {
+              "base": "664450.0000",
+              "stress": "1661125.0000"
+            },
+            "cash_burn": {
+              "base": "1659640.883977900552486187846",
+              "stress": "3319281.767955801104972375692"
+            },
+            "other_claims": {
+              "base": "466900.00",
+              "stress": "1400700.00"
+            }
+          },
+          "base_nav": "23742284.11602209944751381215",
+          "base_discount": "-0.016390879119978362031044724",
+          "stress_nav": "12102243.23204419889502762431",
+          "stress_discount": "-0.993964305816049969549844082",
+          "status": "no_match"
+        }
+      },
+      "review": "not_human_verified",
+      "currency": "USD",
+      "period_end": "2026-07-31",
+      "audit": {
+        "equity.MIND.shares": {
+          "v": "9089055",
+          "unit": "shares",
+          "src": "shares"
+        },
+        "equity.MIND.close": {
+          "v": "2.655",
+          "unit": "USD/share",
+          "src": "close"
+        },
+        "ncav.current_assets": {
+          "v": "42854000",
+          "unit": "USD",
+          "src": "current-assets"
+        },
+        "ncav.total_liabilities": {
+          "v": "6357000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.assets.cash_and_short_term_investments.amount": {
+          "v": "15758000",
+          "unit": "USD",
+          "src": "reported-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.base": {
+          "v": "1",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.stress": {
+          "v": "0.95",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.receivables.amount": {
+          "v": "15034000",
+          "unit": "USD",
+          "src": "reported-receivables"
+        },
+        "asset.assets.receivables.base": {
+          "v": "0.75",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.receivables.stress": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.inventory.amount": {
+          "v": "10526000",
+          "unit": "USD",
+          "src": "reported-inventory"
+        },
+        "asset.assets.inventory.base": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.inventory.stress": {
+          "v": "0.25",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.other_current_assets.amount": {
+          "v": "1536000",
+          "unit": "USD",
+          "src": "reported-other_current_assets"
+        },
+        "asset.assets.other_current_assets.base": {
+          "v": "0.30",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.other_current_assets.stress": {
+          "v": "0.10",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.property_plant_equipment.amount": {
+          "v": "1163000",
+          "unit": "USD",
+          "src": "reported-property_plant_equipment"
+        },
+        "asset.assets.property_plant_equipment.base": {
+          "v": "0.40",
+          "unit": "ratio",
+          "src": "recovery-property_plant_equipment"
+        },
+        "asset.assets.property_plant_equipment.stress": {
+          "v": "0.20",
+          "unit": "ratio",
+          "src": "recovery-property_plant_equipment"
+        },
+        "asset.assets.intangibles.amount": {
+          "v": "1532000",
+          "unit": "USD",
+          "src": "reported-intangibles"
+        },
+        "asset.assets.intangibles.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.intangibles.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.other_noncurrent_assets.amount": {
+          "v": "1141000",
+          "unit": "USD",
+          "src": "reported-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.deductions.liabilities.base": {
+          "v": "6357000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.liabilities.stress": {
+          "v": "6357000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.preferred.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.preferred.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.outside_interests.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.outside_interests.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.incremental_tax.base": {
+          "v": "332225.0000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.incremental_tax.stress": {
+          "v": "664450.0000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.disposal_cost.base": {
+          "v": "664450.0000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.disposal_cost.stress": {
+          "v": "1661125.0000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.cash_burn.base": {
+          "v": "1659640.883977900552486187846",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.cash_burn.stress": {
+          "v": "3319281.767955801104972375692",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.other_claims.base": {
+          "v": "466900.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        },
+        "asset.deductions.other_claims.stress": {
+          "v": "1400700.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        }
+      },
+      "sources": {
+        "shares": {
+          "kind": "filing",
+          "observed": "2026-09-08",
+          "available": "2026-09-09",
+          "locator": "已披露普通股股数",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "close": {
+          "kind": "raw_close",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "估值日未复权常规收盘价",
+          "url": "archive:scans/_market_cache/yahoo/2026-12-01/extended/MIND.json",
+          "sha256": "2b5cb28f828b86ec991be69d6eb631d91fc7abc8ae10f98f9a7b96c570209163"
+        },
+        "current-assets": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-09",
+          "locator": "0001437749-26-029986 · AssetsCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "total-liabilities": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-09",
+          "locator": "0001437749-26-029986 · Liabilities",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "reported-cash_and_short_term_investments": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-09",
+          "locator": "0001437749-26-029986 合并资产负债表。CashAndCashEquivalentsAtCarryingValue，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "recovery-cash_and_short_term_investments": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-cash_and_short_term_investments",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 1／.95，需核实权属、限制和回收率。"
+        },
+        "reported-receivables": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-09",
+          "locator": "0001437749-26-029986 合并资产负债表。AccountsReceivableNetCurrent，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "recovery-receivables": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-receivables",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .75／.50，需核实权属、限制和回收率。"
+        },
+        "reported-inventory": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-09",
+          "locator": "0001437749-26-029986 合并资产负债表。InventoryNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "recovery-inventory": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-inventory",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .50／.25，需核实权属、限制和回收率。"
+        },
+        "reported-other_current_assets": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-09",
+          "locator": "0001437749-26-029986 合并资产负债表。AssetsCurrent 减已单列流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "recovery-other_current_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_current_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .30／.10，需核实权属、限制和回收率。"
+        },
+        "reported-property_plant_equipment": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-09",
+          "locator": "0001437749-26-029986 合并资产负债表。PropertyPlantAndEquipmentNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "recovery-property_plant_equipment": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-property_plant_equipment",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .40／.20，需核实权属、限制和回收率。"
+        },
+        "reported-intangibles": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-09",
+          "locator": "0001437749-26-029986 合并资产负债表。FiniteLivedIntangibleAssetsNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "recovery-intangibles": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-intangibles",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "reported-other_noncurrent_assets": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-09",
+          "locator": "0001437749-26-029986 合并资产负债表。Assets 减 AssetsCurrent 及已单列非流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926029986/0001437749-26-029986-index.htm"
+        },
+        "recovery-other_noncurrent_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_noncurrent_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "deduction-preferred": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-preferred",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "优先额与账面值取高。缺签暂按零，核对索偿。"
+        },
+        "deduction-outside_interests": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-outside_interests",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "两类已见少数权益取高，缺签暂按零。"
+        },
+        "deduction-incremental_tax": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-incremental_tax",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 1%／2% 计增量税。"
+        },
+        "deduction-disposal_cost": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-disposal_cost",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 2%／5% 计处置费。"
+        },
+        "deduction-cash_burn": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-cash_burn",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "年化烧钱 × 3／6 个月。正 FCF 按零消耗。"
+        },
+        "deduction-other_claims": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-other_claims",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按总资产 1%／3% 计未入账索偿。"
+        }
+      },
+      "market_cap": "24131441.025",
+      "market_cap_basis": "estimated_from_prior_disclosed_share_counts"
+    },
+    {
+      "issuer": "HURC / CIK 0000315374",
+      "routes": {
+        "ncav": {
+          "open_items": [
+            "核对 2026-08-31 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。",
+            "parent_and_consolidated_equity_differ"
+          ],
+          "reported_ncav": "154973000",
+          "status": "incomplete",
+          "reason": "ncav.preferred: missing preferred"
+        },
+        "asset": {
+          "open_items": [
+            "核对 2026-08-31 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。",
+            "parent_and_consolidated_equity_differ",
+            "核对资产回收、税费、现金消耗和表外索偿。"
+          ],
+          "asset_bridge": [
+            {
+              "id": "cash_and_short_term_investments",
+              "base": "52087000",
+              "stress": "49482650.00"
+            },
+            {
+              "id": "receivables",
+              "base": "20133750.00",
+              "stress": "13422500.00"
+            },
+            {
+              "id": "inventory",
+              "base": "68308000.00",
+              "stress": "34154000.00"
+            },
+            {
+              "id": "other_current_assets",
+              "base": "2146800.00",
+              "stress": "715600.00"
+            },
+            {
+              "id": "property_plant_equipment",
+              "base": "2862800.00",
+              "stress": "1431400.00"
+            },
+            {
+              "id": "intangibles",
+              "base": "0",
+              "stress": "0"
+            },
+            {
+              "id": "other_noncurrent_assets",
+              "base": "0",
+              "stress": "0"
+            }
+          ],
+          "deduction_bridge": {
+            "liabilities": {
+              "base": "67731000",
+              "stress": "67731000"
+            },
+            "preferred": {
+              "base": "0",
+              "stress": "0"
+            },
+            "outside_interests": {
+              "base": "0",
+              "stress": "0"
+            },
+            "incremental_tax": {
+              "base": "1455383.5000",
+              "stress": "2910767.0000"
+            },
+            "disposal_cost": {
+              "base": "2910767.0000",
+              "stress": "7276917.5000"
+            },
+            "cash_burn": {
+              "base": "0",
+              "stress": "0"
+            },
+            "other_claims": {
+              "base": "2600200.00",
+              "stress": "7800600.00"
+            }
+          },
+          "base_nav": "70840999.5000",
+          "base_discount": "-0.767158921296699095839267485",
+          "stress_nav": "13486865.5000",
+          "stress_discount": "-8.282164507386834991421839270",
+          "status": "no_match"
+        }
+      },
+      "review": "not_human_verified",
+      "currency": "USD",
+      "period_end": "2026-07-31",
+      "audit": {
+        "equity.HURC.shares": {
+          "v": "6476322",
+          "unit": "shares",
+          "src": "shares"
+        },
+        "equity.HURC.close": {
+          "v": "19.33",
+          "unit": "USD/share",
+          "src": "close"
+        },
+        "ncav.current_assets": {
+          "v": "222704000",
+          "unit": "USD",
+          "src": "current-assets"
+        },
+        "ncav.total_liabilities": {
+          "v": "67731000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.assets.cash_and_short_term_investments.amount": {
+          "v": "52087000",
+          "unit": "USD",
+          "src": "reported-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.base": {
+          "v": "1",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.stress": {
+          "v": "0.95",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.receivables.amount": {
+          "v": "26845000",
+          "unit": "USD",
+          "src": "reported-receivables"
+        },
+        "asset.assets.receivables.base": {
+          "v": "0.75",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.receivables.stress": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.inventory.amount": {
+          "v": "136616000",
+          "unit": "USD",
+          "src": "reported-inventory"
+        },
+        "asset.assets.inventory.base": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.inventory.stress": {
+          "v": "0.25",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.other_current_assets.amount": {
+          "v": "7156000",
+          "unit": "USD",
+          "src": "reported-other_current_assets"
+        },
+        "asset.assets.other_current_assets.base": {
+          "v": "0.30",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.other_current_assets.stress": {
+          "v": "0.10",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.property_plant_equipment.amount": {
+          "v": "7157000",
+          "unit": "USD",
+          "src": "reported-property_plant_equipment"
+        },
+        "asset.assets.property_plant_equipment.base": {
+          "v": "0.40",
+          "unit": "ratio",
+          "src": "recovery-property_plant_equipment"
+        },
+        "asset.assets.property_plant_equipment.stress": {
+          "v": "0.20",
+          "unit": "ratio",
+          "src": "recovery-property_plant_equipment"
+        },
+        "asset.assets.intangibles.amount": {
+          "v": "346000",
+          "unit": "USD",
+          "src": "reported-intangibles"
+        },
+        "asset.assets.intangibles.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.intangibles.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.other_noncurrent_assets.amount": {
+          "v": "29813000",
+          "unit": "USD",
+          "src": "reported-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.deductions.liabilities.base": {
+          "v": "67731000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.liabilities.stress": {
+          "v": "67731000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.preferred.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.preferred.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.outside_interests.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.outside_interests.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.incremental_tax.base": {
+          "v": "1455383.5000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.incremental_tax.stress": {
+          "v": "2910767.0000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.disposal_cost.base": {
+          "v": "2910767.0000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.disposal_cost.stress": {
+          "v": "7276917.5000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.cash_burn.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.cash_burn.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.other_claims.base": {
+          "v": "2600200.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        },
+        "asset.deductions.other_claims.stress": {
+          "v": "7800600.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        }
+      },
+      "sources": {
+        "shares": {
+          "kind": "filing",
+          "observed": "2026-08-31",
+          "available": "2026-09-04",
+          "locator": "已披露普通股股数",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "close": {
+          "kind": "raw_close",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "估值日未复权常规收盘价",
+          "url": "archive:scans/_market_cache/yahoo/2026-12-01/extended/HURC.json",
+          "sha256": "208241a4fa882818e6d1605f1b645b21328f1662cf23b9095add75d2d1be7266"
+        },
+        "current-assets": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-04",
+          "locator": "0001104659-26-105453 · AssetsCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "total-liabilities": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-04",
+          "locator": "0001104659-26-105453 · LiabilitiesCurrent_plus_LiabilitiesNoncurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "reported-cash_and_short_term_investments": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-04",
+          "locator": "0001104659-26-105453 合并资产负债表。CashAndCashEquivalentsAtCarryingValue，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "recovery-cash_and_short_term_investments": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-cash_and_short_term_investments",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 1／.95，需核实权属、限制和回收率。"
+        },
+        "reported-receivables": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-04",
+          "locator": "0001104659-26-105453 合并资产负债表。AccountsReceivableNetCurrent，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "recovery-receivables": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-receivables",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .75／.50，需核实权属、限制和回收率。"
+        },
+        "reported-inventory": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-04",
+          "locator": "0001104659-26-105453 合并资产负债表。InventoryNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "recovery-inventory": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-inventory",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .50／.25，需核实权属、限制和回收率。"
+        },
+        "reported-other_current_assets": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-04",
+          "locator": "0001104659-26-105453 合并资产负债表。AssetsCurrent 减已单列流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "recovery-other_current_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_current_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .30／.10，需核实权属、限制和回收率。"
+        },
+        "reported-property_plant_equipment": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-04",
+          "locator": "0001104659-26-105453 合并资产负债表。PropertyPlantAndEquipmentNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "recovery-property_plant_equipment": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-property_plant_equipment",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .40／.20，需核实权属、限制和回收率。"
+        },
+        "reported-intangibles": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-04",
+          "locator": "0001104659-26-105453 合并资产负债表。IntangibleAssetsNetExcludingGoodwill，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "recovery-intangibles": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-intangibles",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "reported-other_noncurrent_assets": {
+          "kind": "filing",
+          "observed": "2026-07-31",
+          "available": "2026-09-04",
+          "locator": "0001104659-26-105453 合并资产负债表。Assets 减 AssetsCurrent 及已单列非流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926105453/0001104659-26-105453-index.htm"
+        },
+        "recovery-other_noncurrent_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_noncurrent_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "deduction-preferred": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-preferred",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "优先额与账面值取高。缺签暂按零，核对索偿。"
+        },
+        "deduction-outside_interests": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-outside_interests",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "两类已见少数权益取高，缺签暂按零。"
+        },
+        "deduction-incremental_tax": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-incremental_tax",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 1%／2% 计增量税。"
+        },
+        "deduction-disposal_cost": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-disposal_cost",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 2%／5% 计处置费。"
+        },
+        "deduction-cash_burn": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-cash_burn",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "年化烧钱 × 3／6 个月。正 FCF 按零消耗。"
+        },
+        "deduction-other_claims": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-other_claims",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按总资产 1%／3% 计未入账索偿。"
+        }
+      },
+      "market_cap": "125187304.26",
+      "market_cap_basis": "estimated_from_prior_disclosed_share_counts"
+    },
+    {
+      "issuer": "NUS / CIK 0001021561",
+      "routes": {
+        "ncav": {
+          "open_items": [
+            "核对 2026-10-31 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。"
+          ],
+          "reported_ncav": "-61179000",
+          "status": "no_match",
+          "reason": "nonpositive NCAV before additional senior claims"
+        },
+        "asset": {
+          "open_items": [
+            "核对 2026-10-31 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。",
+            "核对资产回收、税费、现金消耗和表外索偿。"
+          ],
+          "asset_bridge": [
+            {
+              "id": "cash_and_short_term_investments",
+              "base": "166639000",
+              "stress": "158307050.00"
+            },
+            {
+              "id": "receivables",
+              "base": "38554500.00",
+              "stress": "25703000.00"
+            },
+            {
+              "id": "inventory",
+              "base": "95828000.00",
+              "stress": "47914000.00"
+            },
+            {
+              "id": "other_current_assets",
+              "base": "20914800.00",
+              "stress": "6971600.00"
+            },
+            {
+              "id": "property_plant_equipment",
+              "base": "153174000.00",
+              "stress": "76587000.00"
+            },
+            {
+              "id": "intangibles",
+              "base": "0",
+              "stress": "0"
+            },
+            {
+              "id": "other_noncurrent_assets",
+              "base": "0",
+              "stress": "0"
+            }
+          ],
+          "deduction_bridge": {
+            "liabilities": {
+              "base": "540596000",
+              "stress": "540596000"
+            },
+            "preferred": {
+              "base": "0",
+              "stress": "0"
+            },
+            "outside_interests": {
+              "base": "0",
+              "stress": "0"
+            },
+            "incremental_tax": {
+              "base": "4751103.0000",
+              "stress": "9502206.0000"
+            },
+            "disposal_cost": {
+              "base": "9502206.0000",
+              "stress": "23755515.0000"
+            },
+            "cash_burn": {
+              "base": "10735412.08791208791208791209",
+              "stress": "21470824.17582417582417582418"
+            },
+            "other_claims": {
+              "base": "10880780.00",
+              "stress": "32642340.00"
+            }
+          },
+          "base_nav": "-101355201.0879120879120879121",
+          "base_discount": null,
+          "stress_nav": "-312484235.1758241758241758242",
+          "stress_discount": null,
+          "status": "no_match"
+        }
+      },
+      "review": "not_human_verified",
+      "currency": "USD",
+      "period_end": "2026-09-30",
+      "audit": {
+        "equity.NUS.shares": {
+          "v": "48678057",
+          "unit": "shares",
+          "src": "shares"
+        },
+        "equity.NUS.close": {
+          "v": "4.07",
+          "unit": "USD/share",
+          "src": "close"
+        },
+        "ncav.current_assets": {
+          "v": "479417000",
+          "unit": "USD",
+          "src": "current-assets"
+        },
+        "ncav.total_liabilities": {
+          "v": "540596000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.assets.cash_and_short_term_investments.amount": {
+          "v": "166639000",
+          "unit": "USD",
+          "src": "reported-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.base": {
+          "v": "1",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.stress": {
+          "v": "0.95",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.receivables.amount": {
+          "v": "51406000",
+          "unit": "USD",
+          "src": "reported-receivables"
+        },
+        "asset.assets.receivables.base": {
+          "v": "0.75",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.receivables.stress": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.inventory.amount": {
+          "v": "191656000",
+          "unit": "USD",
+          "src": "reported-inventory"
+        },
+        "asset.assets.inventory.base": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.inventory.stress": {
+          "v": "0.25",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.other_current_assets.amount": {
+          "v": "69716000",
+          "unit": "USD",
+          "src": "reported-other_current_assets"
+        },
+        "asset.assets.other_current_assets.base": {
+          "v": "0.30",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.other_current_assets.stress": {
+          "v": "0.10",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.property_plant_equipment.amount": {
+          "v": "382935000",
+          "unit": "USD",
+          "src": "reported-property_plant_equipment"
+        },
+        "asset.assets.property_plant_equipment.base": {
+          "v": "0.40",
+          "unit": "ratio",
+          "src": "recovery-property_plant_equipment"
+        },
+        "asset.assets.property_plant_equipment.stress": {
+          "v": "0.20",
+          "unit": "ratio",
+          "src": "recovery-property_plant_equipment"
+        },
+        "asset.assets.intangibles.amount": {
+          "v": "41134000",
+          "unit": "USD",
+          "src": "reported-intangibles"
+        },
+        "asset.assets.intangibles.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.intangibles.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.other_noncurrent_assets.amount": {
+          "v": "184592000",
+          "unit": "USD",
+          "src": "reported-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.deductions.liabilities.base": {
+          "v": "540596000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.liabilities.stress": {
+          "v": "540596000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.preferred.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.preferred.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.outside_interests.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.outside_interests.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.incremental_tax.base": {
+          "v": "4751103.0000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.incremental_tax.stress": {
+          "v": "9502206.0000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.disposal_cost.base": {
+          "v": "9502206.0000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.disposal_cost.stress": {
+          "v": "23755515.0000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.cash_burn.base": {
+          "v": "10735412.08791208791208791209",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.cash_burn.stress": {
+          "v": "21470824.17582417582417582418",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.other_claims.base": {
+          "v": "10880780.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        },
+        "asset.deductions.other_claims.stress": {
+          "v": "32642340.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        }
+      },
+      "sources": {
+        "shares": {
+          "kind": "filing",
+          "observed": "2026-10-31",
+          "available": "2026-11-06",
+          "locator": "已披露普通股股数",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "close": {
+          "kind": "raw_close",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "估值日未复权常规收盘价",
+          "url": "archive:scans/_market_cache/yahoo/2026-12-01/extended/NUS.json",
+          "sha256": "9640ed884c32f0bf8fe70d52f3406ab81d4c64d195da82c6b0582a2be1d0a25a"
+        },
+        "current-assets": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-06",
+          "locator": "0001140361-26-042155 · AssetsCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "total-liabilities": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-06",
+          "locator": "0001140361-26-042155 · Liabilities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "reported-cash_and_short_term_investments": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-06",
+          "locator": "0001140361-26-042155 合并资产负债表。CashAndCashEquivalentsAtCarryingValue + ShortTermInvestments，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "recovery-cash_and_short_term_investments": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-cash_and_short_term_investments",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 1／.95，需核实权属、限制和回收率。"
+        },
+        "reported-receivables": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-06",
+          "locator": "0001140361-26-042155 合并资产负债表。AccountsReceivableNetCurrent，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "recovery-receivables": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-receivables",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .75／.50，需核实权属、限制和回收率。"
+        },
+        "reported-inventory": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-06",
+          "locator": "0001140361-26-042155 合并资产负债表。InventoryNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "recovery-inventory": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-inventory",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .50／.25，需核实权属、限制和回收率。"
+        },
+        "reported-other_current_assets": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-06",
+          "locator": "0001140361-26-042155 合并资产负债表。AssetsCurrent 减已单列流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "recovery-other_current_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_current_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .30／.10，需核实权属、限制和回收率。"
+        },
+        "reported-property_plant_equipment": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-06",
+          "locator": "0001140361-26-042155 合并资产负债表。PropertyPlantAndEquipmentNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "recovery-property_plant_equipment": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-property_plant_equipment",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .40／.20，需核实权属、限制和回收率。"
+        },
+        "reported-intangibles": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-06",
+          "locator": "0001140361-26-042155 合并资产负债表。Goodwill_plus_IntangibleAssetsNetExcludingGoodwill，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "recovery-intangibles": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-intangibles",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "reported-other_noncurrent_assets": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-06",
+          "locator": "0001140361-26-042155 合并资产负债表。Assets 减 AssetsCurrent 及已单列非流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126042155/0001140361-26-042155-index.htm"
+        },
+        "recovery-other_noncurrent_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_noncurrent_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "deduction-preferred": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-preferred",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "优先额与账面值取高。缺签暂按零，核对索偿。"
+        },
+        "deduction-outside_interests": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-outside_interests",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "两类已见少数权益取高，缺签暂按零。"
+        },
+        "deduction-incremental_tax": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-incremental_tax",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 1%／2% 计增量税。"
+        },
+        "deduction-disposal_cost": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-disposal_cost",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 2%／5% 计处置费。"
+        },
+        "deduction-cash_burn": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-cash_burn",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "年化烧钱 × 3／6 个月。正 FCF 按零消耗。"
+        },
+        "deduction-other_claims": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-other_claims",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按总资产 1%／3% 计未入账索偿。"
+        }
+      },
+      "market_cap": "198119691.99",
+      "market_cap_basis": "estimated_from_prior_disclosed_share_counts"
+    },
+    {
+      "issuer": "SHOE / CIK 0000895447",
+      "routes": {
+        "ncav": {
+          "open_items": [
+            "核对 2026-09-04 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。"
+          ],
+          "reported_ncav": "99882000",
+          "status": "incomplete",
+          "reason": "ncav.preferred: missing preferred"
+        },
+        "asset": {
+          "open_items": [
+            "核对 2026-09-04 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。",
+            "核对资产回收、税费、现金消耗和表外索偿。"
+          ],
+          "asset_bridge": [
+            {
+              "id": "cash_and_short_term_investments",
+              "base": "131642000",
+              "stress": "125059900.00"
+            },
+            {
+              "id": "receivables",
+              "base": "4700250.00",
+              "stress": "3133500.00"
+            },
+            {
+              "id": "inventory",
+              "base": "213311500.00",
+              "stress": "106655750.00"
+            },
+            {
+              "id": "other_current_assets",
+              "base": "7853400.00",
+              "stress": "2617800.00"
+            },
+            {
+              "id": "property_plant_equipment",
+              "base": "69306000.00",
+              "stress": "34653000.00"
+            },
+            {
+              "id": "intangibles",
+              "base": "0",
+              "stress": "0"
+            },
+            {
+              "id": "other_noncurrent_assets",
+              "base": "0",
+              "stress": "0"
+            }
+          ],
+          "deduction_bridge": {
+            "liabilities": {
+              "base": "490828000",
+              "stress": "490828000"
+            },
+            "preferred": {
+              "base": "0",
+              "stress": "0"
+            },
+            "outside_interests": {
+              "base": "0",
+              "stress": "0"
+            },
+            "incremental_tax": {
+              "base": "4268131.5000",
+              "stress": "8536263.0000"
+            },
+            "disposal_cost": {
+              "base": "8536263.0000",
+              "stress": "21340657.5000"
+            },
+            "cash_burn": {
+              "base": "0",
+              "stress": "0"
+            },
+            "other_claims": {
+              "base": "11676210.00",
+              "stress": "35028630.00"
+            }
+          },
+          "base_nav": "-88495454.5000",
+          "base_discount": null,
+          "stress_nav": "-283613600.5000",
+          "stress_discount": null,
+          "status": "no_match"
+        }
+      },
+      "review": "not_human_verified",
+      "currency": "USD",
+      "period_end": "2026-08-01",
+      "audit": {
+        "equity.SHOE.shares": {
+          "v": "27183815",
+          "unit": "shares",
+          "src": "shares"
+        },
+        "equity.SHOE.close": {
+          "v": "10.92",
+          "unit": "USD/share",
+          "src": "close"
+        },
+        "ncav.current_assets": {
+          "v": "590710000",
+          "unit": "USD",
+          "src": "current-assets"
+        },
+        "ncav.total_liabilities": {
+          "v": "490828000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.assets.cash_and_short_term_investments.amount": {
+          "v": "131642000",
+          "unit": "USD",
+          "src": "reported-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.base": {
+          "v": "1",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.stress": {
+          "v": "0.95",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.receivables.amount": {
+          "v": "6267000",
+          "unit": "USD",
+          "src": "reported-receivables"
+        },
+        "asset.assets.receivables.base": {
+          "v": "0.75",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.receivables.stress": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.inventory.amount": {
+          "v": "426623000",
+          "unit": "USD",
+          "src": "reported-inventory"
+        },
+        "asset.assets.inventory.base": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.inventory.stress": {
+          "v": "0.25",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.other_current_assets.amount": {
+          "v": "26178000",
+          "unit": "USD",
+          "src": "reported-other_current_assets"
+        },
+        "asset.assets.other_current_assets.base": {
+          "v": "0.30",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.other_current_assets.stress": {
+          "v": "0.10",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.property_plant_equipment.amount": {
+          "v": "173265000",
+          "unit": "USD",
+          "src": "reported-property_plant_equipment"
+        },
+        "asset.assets.property_plant_equipment.base": {
+          "v": "0.40",
+          "unit": "ratio",
+          "src": "recovery-property_plant_equipment"
+        },
+        "asset.assets.property_plant_equipment.stress": {
+          "v": "0.20",
+          "unit": "ratio",
+          "src": "recovery-property_plant_equipment"
+        },
+        "asset.assets.intangibles.amount": {
+          "v": "58918000",
+          "unit": "USD",
+          "src": "reported-intangibles"
+        },
+        "asset.assets.intangibles.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.intangibles.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.other_noncurrent_assets.amount": {
+          "v": "344728000",
+          "unit": "USD",
+          "src": "reported-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.deductions.liabilities.base": {
+          "v": "490828000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.liabilities.stress": {
+          "v": "490828000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.preferred.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.preferred.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.outside_interests.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.outside_interests.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.incremental_tax.base": {
+          "v": "4268131.5000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.incremental_tax.stress": {
+          "v": "8536263.0000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.disposal_cost.base": {
+          "v": "8536263.0000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.disposal_cost.stress": {
+          "v": "21340657.5000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.cash_burn.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.cash_burn.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.other_claims.base": {
+          "v": "11676210.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        },
+        "asset.deductions.other_claims.stress": {
+          "v": "35028630.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        }
+      },
+      "sources": {
+        "shares": {
+          "kind": "filing",
+          "observed": "2026-09-04",
+          "available": "2026-09-10",
+          "locator": "已披露普通股股数",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "close": {
+          "kind": "raw_close",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "估值日未复权常规收盘价",
+          "url": "archive:scans/_market_cache/yahoo/2026-12-01/extended/SHOE.json",
+          "sha256": "a5c705e98331896ae3a571678750bf9cbc2118ea0c5368efb49828717c73d3b0"
+        },
+        "current-assets": {
+          "kind": "filing",
+          "observed": "2026-08-01",
+          "available": "2026-09-10",
+          "locator": "0001193125-26-387855 · AssetsCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "total-liabilities": {
+          "kind": "filing",
+          "observed": "2026-08-01",
+          "available": "2026-09-10",
+          "locator": "0001193125-26-387855 · Liabilities",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "reported-cash_and_short_term_investments": {
+          "kind": "filing",
+          "observed": "2026-08-01",
+          "available": "2026-09-10",
+          "locator": "0001193125-26-387855 合并资产负债表。CashAndCashEquivalentsAtCarryingValue + MarketableSecuritiesCurrent，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "recovery-cash_and_short_term_investments": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-cash_and_short_term_investments",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 1／.95，需核实权属、限制和回收率。"
+        },
+        "reported-receivables": {
+          "kind": "filing",
+          "observed": "2026-08-01",
+          "available": "2026-09-10",
+          "locator": "0001193125-26-387855 合并资产负债表。AccountsReceivableNetCurrent，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "recovery-receivables": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-receivables",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .75／.50，需核实权属、限制和回收率。"
+        },
+        "reported-inventory": {
+          "kind": "filing",
+          "observed": "2026-08-01",
+          "available": "2026-09-10",
+          "locator": "0001193125-26-387855 合并资产负债表。InventoryNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "recovery-inventory": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-inventory",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .50／.25，需核实权属、限制和回收率。"
+        },
+        "reported-other_current_assets": {
+          "kind": "filing",
+          "observed": "2026-08-01",
+          "available": "2026-09-10",
+          "locator": "0001193125-26-387855 合并资产负债表。AssetsCurrent 减已单列流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "recovery-other_current_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_current_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .30／.10，需核实权属、限制和回收率。"
+        },
+        "reported-property_plant_equipment": {
+          "kind": "filing",
+          "observed": "2026-08-01",
+          "available": "2026-09-10",
+          "locator": "0001193125-26-387855 合并资产负债表。PropertyPlantAndEquipmentNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "recovery-property_plant_equipment": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-property_plant_equipment",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .40／.20，需核实权属、限制和回收率。"
+        },
+        "reported-intangibles": {
+          "kind": "filing",
+          "observed": "2026-08-01",
+          "available": "2026-09-10",
+          "locator": "0001193125-26-387855 合并资产负债表。Goodwill_plus_IntangibleAssetsNetExcludingGoodwill，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "recovery-intangibles": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-intangibles",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "reported-other_noncurrent_assets": {
+          "kind": "filing",
+          "observed": "2026-08-01",
+          "available": "2026-09-10",
+          "locator": "0001193125-26-387855 合并资产负债表。Assets 减 AssetsCurrent 及已单列非流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387855/0001193125-26-387855-index.htm"
+        },
+        "recovery-other_noncurrent_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_noncurrent_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "deduction-preferred": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-preferred",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "优先额与账面值取高。缺签暂按零，核对索偿。"
+        },
+        "deduction-outside_interests": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-outside_interests",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "两类已见少数权益取高，缺签暂按零。"
+        },
+        "deduction-incremental_tax": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-incremental_tax",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 1%／2% 计增量税。"
+        },
+        "deduction-disposal_cost": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-disposal_cost",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 2%／5% 计处置费。"
+        },
+        "deduction-cash_burn": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-cash_burn",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "年化烧钱 × 3／6 个月。正 FCF 按零消耗。"
+        },
+        "deduction-other_claims": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-other_claims",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按总资产 1%／3% 计未入账索偿。"
+        }
+      },
+      "market_cap": "296847259.80",
+      "market_cap_basis": "estimated_from_prior_disclosed_share_counts"
+    },
+    {
+      "issuer": "CLNE / CIK 0001368265",
+      "routes": {
+        "ncav": {
+          "open_items": [
+            "核对 2026-10-30 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。",
+            "review_MinorityInterest",
+            "parent_and_consolidated_equity_differ"
+          ],
+          "reported_ncav": "-137470000",
+          "status": "no_match",
+          "reason": "nonpositive NCAV before additional senior claims"
+        },
+        "asset": {
+          "open_items": [
+            "核对 2026-10-30 后各股类股数及融资。",
+            "核对优先清偿额和外部股东索偿。",
+            "review_MinorityInterest",
+            "parent_and_consolidated_equity_differ",
+            "核对资产回收、税费、现金消耗和表外索偿。"
+          ],
+          "asset_bridge": [
+            {
+              "id": "cash_and_short_term_investments",
+              "base": "140155000",
+              "stress": "133147250.00"
+            },
+            {
+              "id": "receivables",
+              "base": "84753750.00",
+              "stress": "56502500.00"
+            },
+            {
+              "id": "inventory",
+              "base": "20947500.00",
+              "stress": "10473750.00"
+            },
+            {
+              "id": "other_current_assets",
+              "base": "14251200.00",
+              "stress": "4750400.00"
+            },
+            {
+              "id": "intangibles",
+              "base": "0",
+              "stress": "0"
+            },
+            {
+              "id": "other_noncurrent_assets",
+              "base": "0",
+              "stress": "0"
+            }
+          ],
+          "deduction_bridge": {
+            "liabilities": {
+              "base": "480029000",
+              "stress": "480029000"
+            },
+            "preferred": {
+              "base": "0",
+              "stress": "0"
+            },
+            "outside_interests": {
+              "base": "5150000",
+              "stress": "5150000"
+            },
+            "incremental_tax": {
+              "base": "2601074.5000",
+              "stress": "5202149.0000"
+            },
+            "disposal_cost": {
+              "base": "5202149.0000",
+              "stress": "13005372.5000"
+            },
+            "cash_burn": {
+              "base": "0",
+              "stress": "0"
+            },
+            "other_claims": {
+              "base": "10456260.00",
+              "stress": "31368780.00"
+            }
+          },
+          "base_nav": "-243331033.5000",
+          "base_discount": null,
+          "stress_nav": "-329881401.5000",
+          "stress_discount": null,
+          "status": "no_match"
+        }
+      },
+      "review": "not_human_verified",
+      "currency": "USD",
+      "period_end": "2026-09-30",
+      "audit": {
+        "equity.CLNE.shares": {
+          "v": "220496120",
+          "unit": "shares",
+          "src": "shares"
+        },
+        "equity.CLNE.close": {
+          "v": "1.6",
+          "unit": "USD/share",
+          "src": "close"
+        },
+        "ncav.current_assets": {
+          "v": "342559000",
+          "unit": "USD",
+          "src": "current-assets"
+        },
+        "ncav.total_liabilities": {
+          "v": "480029000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.assets.cash_and_short_term_investments.amount": {
+          "v": "140155000",
+          "unit": "USD",
+          "src": "reported-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.base": {
+          "v": "1",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.cash_and_short_term_investments.stress": {
+          "v": "0.95",
+          "unit": "ratio",
+          "src": "recovery-cash_and_short_term_investments"
+        },
+        "asset.assets.receivables.amount": {
+          "v": "113005000",
+          "unit": "USD",
+          "src": "reported-receivables"
+        },
+        "asset.assets.receivables.base": {
+          "v": "0.75",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.receivables.stress": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-receivables"
+        },
+        "asset.assets.inventory.amount": {
+          "v": "41895000",
+          "unit": "USD",
+          "src": "reported-inventory"
+        },
+        "asset.assets.inventory.base": {
+          "v": "0.50",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.inventory.stress": {
+          "v": "0.25",
+          "unit": "ratio",
+          "src": "recovery-inventory"
+        },
+        "asset.assets.other_current_assets.amount": {
+          "v": "47504000",
+          "unit": "USD",
+          "src": "reported-other_current_assets"
+        },
+        "asset.assets.other_current_assets.base": {
+          "v": "0.30",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.other_current_assets.stress": {
+          "v": "0.10",
+          "unit": "ratio",
+          "src": "recovery-other_current_assets"
+        },
+        "asset.assets.intangibles.amount": {
+          "v": "9521000",
+          "unit": "USD",
+          "src": "reported-intangibles"
+        },
+        "asset.assets.intangibles.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.intangibles.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-intangibles"
+        },
+        "asset.assets.other_noncurrent_assets.amount": {
+          "v": "693546000",
+          "unit": "USD",
+          "src": "reported-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.base": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.assets.other_noncurrent_assets.stress": {
+          "v": "0",
+          "unit": "ratio",
+          "src": "recovery-other_noncurrent_assets"
+        },
+        "asset.deductions.liabilities.base": {
+          "v": "480029000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.liabilities.stress": {
+          "v": "480029000",
+          "unit": "USD",
+          "src": "total-liabilities"
+        },
+        "asset.deductions.preferred.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.preferred.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-preferred"
+        },
+        "asset.deductions.outside_interests.base": {
+          "v": "5150000",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.outside_interests.stress": {
+          "v": "5150000",
+          "unit": "USD",
+          "src": "deduction-outside_interests"
+        },
+        "asset.deductions.incremental_tax.base": {
+          "v": "2601074.5000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.incremental_tax.stress": {
+          "v": "5202149.0000",
+          "unit": "USD",
+          "src": "deduction-incremental_tax"
+        },
+        "asset.deductions.disposal_cost.base": {
+          "v": "5202149.0000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.disposal_cost.stress": {
+          "v": "13005372.5000",
+          "unit": "USD",
+          "src": "deduction-disposal_cost"
+        },
+        "asset.deductions.cash_burn.base": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.cash_burn.stress": {
+          "v": "0",
+          "unit": "USD",
+          "src": "deduction-cash_burn"
+        },
+        "asset.deductions.other_claims.base": {
+          "v": "10456260.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        },
+        "asset.deductions.other_claims.stress": {
+          "v": "31368780.00",
+          "unit": "USD",
+          "src": "deduction-other_claims"
+        }
+      },
+      "sources": {
+        "shares": {
+          "kind": "filing",
+          "observed": "2026-10-30",
+          "available": "2026-11-05",
+          "locator": "已披露普通股股数",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/0001104659-26-123377-index.htm"
+        },
+        "close": {
+          "kind": "raw_close",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "估值日未复权常规收盘价",
+          "url": "archive:scans/_market_cache/yahoo/2026-12-01/extended/CLNE.json",
+          "sha256": "7887abd6c7398bdb40a72ae6d1c34b0a2e30068d0be281558a274cfe63c087c4"
+        },
+        "current-assets": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-05",
+          "locator": "0001104659-26-123377 · AssetsCurrent",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/0001104659-26-123377-index.htm"
+        },
+        "total-liabilities": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-05",
+          "locator": "0001104659-26-123377 · Liabilities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/0001104659-26-123377-index.htm"
+        },
+        "reported-cash_and_short_term_investments": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-05",
+          "locator": "0001104659-26-123377 合并资产负债表。CashAndCashEquivalentsAtCarryingValue + ShortTermInvestments，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/0001104659-26-123377-index.htm"
+        },
+        "recovery-cash_and_short_term_investments": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-cash_and_short_term_investments",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 1／.95，需核实权属、限制和回收率。"
+        },
+        "reported-receivables": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-05",
+          "locator": "0001104659-26-123377 合并资产负债表。AccountsReceivableNetCurrent，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/0001104659-26-123377-index.htm"
+        },
+        "recovery-receivables": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-receivables",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .75／.50，需核实权属、限制和回收率。"
+        },
+        "reported-inventory": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-05",
+          "locator": "0001104659-26-123377 合并资产负债表。InventoryNet，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/0001104659-26-123377-index.htm"
+        },
+        "recovery-inventory": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-inventory",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .50／.25，需核实权属、限制和回收率。"
+        },
+        "reported-other_current_assets": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-05",
+          "locator": "0001104659-26-123377 合并资产负债表。AssetsCurrent 减已单列流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/0001104659-26-123377-index.htm"
+        },
+        "recovery-other_current_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_current_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 .30／.10，需核实权属、限制和回收率。"
+        },
+        "reported-intangibles": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-05",
+          "locator": "0001104659-26-123377 合并资产负债表。Goodwill_plus_IntangibleAssetsNetExcludingGoodwill，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/0001104659-26-123377-index.htm"
+        },
+        "recovery-intangibles": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-intangibles",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "reported-other_noncurrent_assets": {
+          "kind": "filing",
+          "observed": "2026-09-30",
+          "available": "2026-11-05",
+          "locator": "0001104659-26-123377 合并资产负债表。Assets 减 AssetsCurrent 及已单列非流动项目，单位 USD。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/0001104659-26-123377-index.htm"
+        },
+        "recovery-other_noncurrent_assets": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "recovery-other_noncurrent_assets",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "基准／压力回收假设为 0／0，需核实权属、限制和回收率。"
+        },
+        "deduction-preferred": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-preferred",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "优先额与账面值取高。缺签暂按零，核对索偿。"
+        },
+        "deduction-outside_interests": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-outside_interests",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "两类已见少数权益取高，缺签暂按零。"
+        },
+        "deduction-incremental_tax": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-incremental_tax",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 1%／2% 计增量税。"
+        },
+        "deduction-disposal_cost": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-disposal_cost",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按基准回收额的 2%／5% 计处置费。"
+        },
+        "deduction-cash_burn": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-cash_burn",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "年化烧钱 × 3／6 个月。正 FCF 按零消耗。"
+        },
+        "deduction-other_claims": {
+          "kind": "assumption",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "deduction-other_claims",
+          "url": "archive:scripts/screener_pipeline.py",
+          "sha256": "d29be28366de8f7c7526c094c5993e5add065f52c62228f399644141f60d3ed5",
+          "rationale": "按总资产 1%／3% 计未入账索偿。"
+        }
+      },
+      "market_cap": "352793792.0",
+      "market_cap_basis": "estimated_from_prior_disclosed_share_counts"
+    }
+  ]
+}
