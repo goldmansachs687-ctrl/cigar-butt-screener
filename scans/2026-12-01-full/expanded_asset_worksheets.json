@@ -1,0 +1,1118 @@
+{
+  "version": 1,
+  "as_of": "2026-12-01",
+  "min_discount": "0.30",
+  "max_age_days": 180,
+  "issuers": [
+    {
+      "id": "LGIH / 0001580670",
+      "symbol": "LGIH",
+      "cik": "0001580670",
+      "issuer_name": "LGI Homes, Inc.",
+      "currency": "USD",
+      "period_end": "2026-09-30",
+      "all_common_classes": true,
+      "sources": {
+        "quote": {
+          "kind": "raw_close",
+          "url": "archive:scans/2026-12-01-full/expanded_review_metrics.csv",
+          "sha256": "4cb2449e6ba303391ed6144c59dee22825bbe4958bd13415918d7c6991ef685b",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "LGIH row, unadjusted_close_2026_12_01; underlying regular closing-bar archive digest in quote_source_sha256"
+        },
+        "shares": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/0001580670-26-000088-index.htm",
+          "observed": "2026-10-29",
+          "available": "2026-11-03",
+          "locator": "10-Q/K cover outstanding common shares on stated cover date"
+        },
+        "cash": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Balance sheet: cash and cash equivalents"
+        },
+        "recover-cash": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Balance sheet: cash and cash equivalents",
+          "rationale": "按报表现金；运营占用在持有成本中计。"
+        },
+        "ar": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Balance sheet: accounts receivable"
+        },
+        "recover-ar": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Balance sheet: accounts receivable",
+          "rationale": "已交付对应款留2%/15%回款摩擦，未取得个别客户账龄。"
+        },
+        "land": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Note 2 Real Estate Inventory, Land, land under development and finished lots; MD&A orders and backlog"
+        },
+        "recover-land": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 2 Real Estate Inventory, Land, land under development and finished lots; MD&A orders and backlog",
+          "rationale": "该行合计生地、在建及成品地，无按成本拆分或整批不可撤回报价。前九月净订单下降30%，取消率由28.1%升至48.9%。正常批次交易以成本95%计；压力测试整批折价30%。取消率不是土地市价折幅。"
+        },
+        "finished": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Note 2 Completed homes; MD&A homebuilding gross margin"
+        },
+        "recover-finished": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 2 Completed homes; MD&A homebuilding gross margin",
+          "rationale": "当期住宅毛利为正且有实际销售；基准取成本，压力取成本85%，不按未交割订单原价估值。"
+        },
+        "wip": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Note 2 Homes in progress; MD&A costs and order cancellations"
+        },
+        "recover-wip": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 2 Homes in progress; MD&A costs and order cancellations",
+          "rationale": "未完工住宅采用现状转让毛价；分别低于成本10%/35%，不额外重复扣竣工成本。"
+        },
+        "centers": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Note 2 Information centers"
+        },
+        "recover-centers": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 2 Information centers",
+          "rationale": "样板与临时展示设施的独立市场小于已完工住宅。"
+        },
+        "held": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Note 2 Land held for sale; statement of operations Land and other sales"
+        },
+        "recover-held": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 2 Land held for sale; statement of operations Land and other sales",
+          "rationale": "有当期其他土地销售，不证明每一地块能按同样溢价退出。"
+        },
+        "deposits": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Note 10: land deposits, about $11m conditionally refundable"
+        },
+        "recover-deposits": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 10: land deposits, about $11m conditionally refundable",
+          "rationale": "半数大致对应有条件的退款金额；压力折损解除条件。"
+        },
+        "ppe": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Balance sheet PP&E, net; Note 2 and business description LGI Living"
+        },
+        "recover-ppe": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Balance sheet PP&E, net; Note 2 and business description LGI Living",
+          "rationale": "账列固定资产保留运营物业和设施残值，无第三方整体报价。"
+        },
+        "other": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Balance sheet Other assets; Notes 1 and 10"
+        },
+        "recover-other": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Balance sheet Other assets; Notes 1 and 10",
+          "rationale": "包含非现金或需持续经营的权益。基准只赋少量残值，压力取零。"
+        },
+        "dta": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Balance sheet Deferred tax assets; Note 5"
+        },
+        "recover-dta": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Balance sheet Deferred tax assets; Note 5",
+          "rationale": "不预支未来可抵税利润。"
+        },
+        "goodwill": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Balance sheet Goodwill"
+        },
+        "recover-goodwill": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Balance sheet Goodwill",
+          "rationale": "无独立转让对价。"
+        },
+        "liabilities": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Consolidated Balance Sheets, Total liabilities"
+        },
+        "outside_interests": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Consolidated Balance Sheets, total equity equals common stockholders equity; equity statement"
+        },
+        "preferred": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-03",
+          "locator": "Consolidated Balance Sheets, only common stock issued; Note 6 equity"
+        },
+        "incremental_tax": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 5 income taxes and Note 2 inventory, $3487.271m",
+          "rationale": "账面以下处置不预估新增企业所得税；压力计库存账面0.5%税费准备，须以各州计税基础替换。"
+        },
+        "disposal_cost": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 2 inventory and statement of operations selling expenses",
+          "rationale": "库存成本1%/3%作为额外经纪法律和过户预算，不含税与下列人员成本。"
+        },
+        "cash_burn": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 4 Q3 interest incurred $28.928m; Q3 G&A $26.298m",
+          "rationale": "基准留一季融资利息加40%总部费用，合39.4472m；压力留近三季、随处置递减的融资与留守人员费用101m。已资本化历史利息在存货中，不重复计为未来现金。"
+        },
+        "other_claims": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000088/lgih-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Notes 4 and 10, unamortized debt costs $16.716m; bonds and letters $416.8m",
+          "rationale": "清偿按债面补回未摊融资费；压力另留保证名义额5%增量损失，不将全部保证重复计入开发成本。"
+        }
+      },
+      "equity": [
+        {
+          "id": "common",
+          "shares": {
+            "v": "23270358",
+            "unit": "shares",
+            "src": "shares"
+          },
+          "close": {
+            "v": "40.7",
+            "unit": "USD/share",
+            "src": "quote"
+          }
+        }
+      ],
+      "routes": {
+        "asset": {
+          "basis": "consolidated",
+          "scope_note": "未分类合并资产负债表，逐项对到报表总资产。地产按现状毛价回收，税、外部销售费和持有期总部及利息单列。普通股压力目标为1−市值/压力净值≥30%。价格折让、处置时间和额外索偿均为敏感性。",
+          "assets": [
+            {
+              "id": "cash",
+              "amount": {
+                "v": "69437000.000",
+                "unit": "USD",
+                "src": "cash"
+              },
+              "base": {
+                "v": "1",
+                "unit": "ratio",
+                "src": "recover-cash"
+              },
+              "stress": {
+                "v": "1",
+                "unit": "ratio",
+                "src": "recover-cash"
+              }
+            },
+            {
+              "id": "ar",
+              "amount": {
+                "v": "29013000.000",
+                "unit": "USD",
+                "src": "ar"
+              },
+              "base": {
+                "v": "0.98",
+                "unit": "ratio",
+                "src": "recover-ar"
+              },
+              "stress": {
+                "v": "0.85",
+                "unit": "ratio",
+                "src": "recover-ar"
+              }
+            },
+            {
+              "id": "land",
+              "amount": {
+                "v": "2466097000.000",
+                "unit": "USD",
+                "src": "land"
+              },
+              "base": {
+                "v": "0.95",
+                "unit": "ratio",
+                "src": "recover-land"
+              },
+              "stress": {
+                "v": "0.7",
+                "unit": "ratio",
+                "src": "recover-land"
+              }
+            },
+            {
+              "id": "finished",
+              "amount": {
+                "v": "537866000.000",
+                "unit": "USD",
+                "src": "finished"
+              },
+              "base": {
+                "v": "1",
+                "unit": "ratio",
+                "src": "recover-finished"
+              },
+              "stress": {
+                "v": "0.85",
+                "unit": "ratio",
+                "src": "recover-finished"
+              }
+            },
+            {
+              "id": "wip",
+              "amount": {
+                "v": "374074000.000",
+                "unit": "USD",
+                "src": "wip"
+              },
+              "base": {
+                "v": "0.9",
+                "unit": "ratio",
+                "src": "recover-wip"
+              },
+              "stress": {
+                "v": "0.65",
+                "unit": "ratio",
+                "src": "recover-wip"
+              }
+            },
+            {
+              "id": "centers",
+              "amount": {
+                "v": "66266000.000",
+                "unit": "USD",
+                "src": "centers"
+              },
+              "base": {
+                "v": "0.7",
+                "unit": "ratio",
+                "src": "recover-centers"
+              },
+              "stress": {
+                "v": "0.4",
+                "unit": "ratio",
+                "src": "recover-centers"
+              }
+            },
+            {
+              "id": "held",
+              "amount": {
+                "v": "42968000.000",
+                "unit": "USD",
+                "src": "held"
+              },
+              "base": {
+                "v": "0.95",
+                "unit": "ratio",
+                "src": "recover-held"
+              },
+              "stress": {
+                "v": "0.7",
+                "unit": "ratio",
+                "src": "recover-held"
+              }
+            },
+            {
+              "id": "deposits",
+              "amount": {
+                "v": "22420000.00",
+                "unit": "USD",
+                "src": "deposits"
+              },
+              "base": {
+                "v": "0.5",
+                "unit": "ratio",
+                "src": "recover-deposits"
+              },
+              "stress": {
+                "v": "0.2",
+                "unit": "ratio",
+                "src": "recover-deposits"
+              }
+            },
+            {
+              "id": "ppe",
+              "amount": {
+                "v": "189811000.000",
+                "unit": "USD",
+                "src": "ppe"
+              },
+              "base": {
+                "v": "0.7",
+                "unit": "ratio",
+                "src": "recover-ppe"
+              },
+              "stress": {
+                "v": "0.4",
+                "unit": "ratio",
+                "src": "recover-ppe"
+              }
+            },
+            {
+              "id": "other",
+              "amount": {
+                "v": "115996000.000",
+                "unit": "USD",
+                "src": "other"
+              },
+              "base": {
+                "v": "0.25",
+                "unit": "ratio",
+                "src": "recover-other"
+              },
+              "stress": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-other"
+              }
+            },
+            {
+              "id": "dta",
+              "amount": {
+                "v": "10483000.000",
+                "unit": "USD",
+                "src": "dta"
+              },
+              "base": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-dta"
+              },
+              "stress": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-dta"
+              }
+            },
+            {
+              "id": "goodwill",
+              "amount": {
+                "v": "12018000.000",
+                "unit": "USD",
+                "src": "goodwill"
+              },
+              "base": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-goodwill"
+              },
+              "stress": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-goodwill"
+              }
+            }
+          ],
+          "deductions": {
+            "liabilities": {
+              "base": {
+                "v": "1776023000.000",
+                "unit": "USD",
+                "src": "liabilities"
+              },
+              "stress": {
+                "v": "1776023000.000",
+                "unit": "USD",
+                "src": "liabilities"
+              }
+            },
+            "outside_interests": {
+              "base": {
+                "v": "0",
+                "unit": "USD",
+                "src": "outside_interests"
+              },
+              "stress": {
+                "v": "0",
+                "unit": "USD",
+                "src": "outside_interests"
+              }
+            },
+            "preferred": {
+              "base": {
+                "v": "0",
+                "unit": "USD",
+                "src": "preferred"
+              },
+              "stress": {
+                "v": "0",
+                "unit": "USD",
+                "src": "preferred"
+              }
+            },
+            "incremental_tax": {
+              "base": {
+                "v": "0",
+                "unit": "USD",
+                "src": "incremental_tax"
+              },
+              "stress": {
+                "v": "17436355.000000",
+                "unit": "USD",
+                "src": "incremental_tax"
+              }
+            },
+            "disposal_cost": {
+              "base": {
+                "v": "34872710.00000",
+                "unit": "USD",
+                "src": "disposal_cost"
+              },
+              "stress": {
+                "v": "104618130.00000",
+                "unit": "USD",
+                "src": "disposal_cost"
+              }
+            },
+            "cash_burn": {
+              "base": {
+                "v": "39447200.0000",
+                "unit": "USD",
+                "src": "cash_burn"
+              },
+              "stress": {
+                "v": "101000000.0",
+                "unit": "USD",
+                "src": "cash_burn"
+              }
+            },
+            "other_claims": {
+              "base": {
+                "v": "16716000.000",
+                "unit": "USD",
+                "src": "other_claims"
+              },
+              "stress": {
+                "v": "37556000.000",
+                "unit": "USD",
+                "src": "other_claims"
+              }
+            }
+          },
+          "open_items": [
+            "土地分地区成本与成交单价不可逐批匹配；下次复核折让、取消、整批买方报价及库存账龄。",
+            "未计购地选择权全部名义价；有条件押金单独折价。10月9日修订信贷期限、额度及约束，不能作为可派现款。"
+          ]
+        }
+      }
+    },
+    {
+      "id": "FOR / 0001406587",
+      "symbol": "FOR",
+      "cik": "0001406587",
+      "issuer_name": "Forestar Group Inc.",
+      "currency": "USD",
+      "period_end": "2026-09-30",
+      "all_common_classes": true,
+      "sources": {
+        "quote": {
+          "kind": "raw_close",
+          "url": "archive:scans/2026-12-01-full/expanded_review_metrics.csv",
+          "sha256": "4cb2449e6ba303391ed6144c59dee22825bbe4958bd13415918d7c6991ef685b",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "FOR row, unadjusted_close_2026_12_01; underlying regular closing-bar archive digest in quote_source_sha256"
+        },
+        "shares": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/0001628280-26-074699-index.htm",
+          "observed": "2026-11-13",
+          "available": "2026-11-18",
+          "locator": "10-Q/K cover outstanding common shares on stated cover date"
+        },
+        "cash": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Balance sheets, Cash and cash equivalents"
+        },
+        "recover-cash": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Balance sheets, Cash and cash equivalents",
+          "rationale": "现金全计，买方订金相应负债全额扣除。"
+        },
+        "development": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Note 3 Real Estate developed and under development; MD&A controlled lots"
+        },
+        "recover-development": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 3 Real Estate developed and under development; MD&A controlled lots",
+          "rationale": "实际有开发地成交且本期卖地有毛利。但成品和在建合报，8,100已全开发并不代表按金额的大多数。相对成本减4%/24%试算整批毛价。"
+        },
+        "future": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Note 3 Land held for future development, D.R. Horton contractual pricing"
+        },
+        "recover-future": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 3 Land held for future development, D.R. Horton contractual pricing",
+          "rationale": "多数地块约定若完成出售可按成本加12%–16%年化结算；基准不计加价，压力考虑履约条件及监管成本。"
+        },
+        "ppe": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Balance sheets, PP&E, net"
+        },
+        "recover-ppe": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Balance sheets, PP&E, net",
+          "rationale": "专用资产二手残值压力。"
+        },
+        "ar": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Note 6 Other Assets, receivables net"
+        },
+        "recover-ar": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 6 Other Assets, receivables net",
+          "rationale": "账面应收净额仍随交易对手结算。"
+        },
+        "rou": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Note 6 other assets, lease ROU"
+        },
+        "recover-rou": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 6 other assets, lease ROU",
+          "rationale": "无独立可售权证。"
+        },
+        "prepaid": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Note 6 prepaid expenses"
+        },
+        "recover-prepaid": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 6 prepaid expenses",
+          "rationale": "合同退出或不能退回。"
+        },
+        "deposits": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Notes 3/6, annual land deposit and pre-acquisition write-offs $11.3m"
+        },
+        "recover-deposits": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Notes 3/6, annual land deposit and pre-acquisition write-offs $11.3m",
+          "rationale": "对可退合同的敏感性；本年已确认选择权成本弃置，不直接假定全收。"
+        },
+        "reimbursements": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Note 6 pledged reimbursements asset"
+        },
+        "recover-reimbursements": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 6 pledged reimbursements asset",
+          "rationale": "返还附带条件与质押；对应账列义务已在总负债扣除。"
+        },
+        "other": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Note 6 Remaining other assets"
+        },
+        "recover-other": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 6 Remaining other assets",
+          "rationale": "不预支残值。"
+        },
+        "liabilities": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Consolidated Balance Sheets, Total liabilities"
+        },
+        "outside_interests": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Consolidated Balance Sheets, Noncontrolling interests"
+        },
+        "preferred": {
+          "kind": "filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-09-30",
+          "available": "2026-11-18",
+          "locator": "Consolidated Balance Sheets, common stock and capital structure Note 10"
+        },
+        "incremental_tax": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 9 income taxes; Note 3 real estate $2530.8m",
+          "rationale": "已保留账列递延税负，基准不加税。压力增加地产成本0.5%作为地方出售税基差异敏感性。"
+        },
+        "disposal_cost": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Note 3 real estate, MD&A cost of sales and SG&A",
+          "rationale": "整批过户、顾问和经纪费按库存成本1%/3%；不含税和内部费用。"
+        },
+        "cash_burn": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "MD&A FY26 SG&A $151m and interest incurred $49.9m",
+          "rationale": "持有期每季费用按年度融资利息加40%年度总部费用除四，基准一季压力三季，分别27.575/82.725m。"
+        },
+        "other_claims": {
+          "kind": "assumption",
+          "url": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+          "observed": "2026-12-01",
+          "available": "2026-12-01",
+          "locator": "Notes 7 & 12: unamortized issuance $5.8m, performance sureties $898.6m",
+          "rationale": "补债面差额；压力设保证名义额2%的增量履约漏损，不重扣已计应付开发款。"
+        }
+      },
+      "equity": [
+        {
+          "id": "common",
+          "shares": {
+            "v": "51071507",
+            "unit": "shares",
+            "src": "shares"
+          },
+          "close": {
+            "v": "22.33",
+            "unit": "USD/share",
+            "src": "quote"
+          }
+        }
+      ],
+      "routes": {
+        "asset": {
+          "basis": "consolidated",
+          "scope_note": "未分类合并资产负债表，逐项对到报表总资产。地产按现状毛价回收，税、外部销售费和持有期总部及利息单列。普通股压力目标为1−市值/压力净值≥30%。价格折让、处置时间和额外索偿均为敏感性。",
+          "assets": [
+            {
+              "id": "cash",
+              "amount": {
+                "v": "657000000",
+                "unit": "USD",
+                "src": "cash"
+              },
+              "base": {
+                "v": "1",
+                "unit": "ratio",
+                "src": "recover-cash"
+              },
+              "stress": {
+                "v": "1",
+                "unit": "ratio",
+                "src": "recover-cash"
+              }
+            },
+            {
+              "id": "development",
+              "amount": {
+                "v": "2388000000",
+                "unit": "USD",
+                "src": "development"
+              },
+              "base": {
+                "v": "0.96",
+                "unit": "ratio",
+                "src": "recover-development"
+              },
+              "stress": {
+                "v": "0.76",
+                "unit": "ratio",
+                "src": "recover-development"
+              }
+            },
+            {
+              "id": "future",
+              "amount": {
+                "v": "142800000.0",
+                "unit": "USD",
+                "src": "future"
+              },
+              "base": {
+                "v": "1",
+                "unit": "ratio",
+                "src": "recover-future"
+              },
+              "stress": {
+                "v": "0.85",
+                "unit": "ratio",
+                "src": "recover-future"
+              }
+            },
+            {
+              "id": "ppe",
+              "amount": {
+                "v": "6900000.0",
+                "unit": "USD",
+                "src": "ppe"
+              },
+              "base": {
+                "v": "0.4",
+                "unit": "ratio",
+                "src": "recover-ppe"
+              },
+              "stress": {
+                "v": "0.15",
+                "unit": "ratio",
+                "src": "recover-ppe"
+              }
+            },
+            {
+              "id": "ar",
+              "amount": {
+                "v": "36100000.0",
+                "unit": "USD",
+                "src": "ar"
+              },
+              "base": {
+                "v": "0.98",
+                "unit": "ratio",
+                "src": "recover-ar"
+              },
+              "stress": {
+                "v": "0.85",
+                "unit": "ratio",
+                "src": "recover-ar"
+              }
+            },
+            {
+              "id": "rou",
+              "amount": {
+                "v": "14600000.0",
+                "unit": "USD",
+                "src": "rou"
+              },
+              "base": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-rou"
+              },
+              "stress": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-rou"
+              }
+            },
+            {
+              "id": "prepaid",
+              "amount": {
+                "v": "10800000.0",
+                "unit": "USD",
+                "src": "prepaid"
+              },
+              "base": {
+                "v": "0.1",
+                "unit": "ratio",
+                "src": "recover-prepaid"
+              },
+              "stress": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-prepaid"
+              }
+            },
+            {
+              "id": "deposits",
+              "amount": {
+                "v": "28300000.0",
+                "unit": "USD",
+                "src": "deposits"
+              },
+              "base": {
+                "v": "0.55",
+                "unit": "ratio",
+                "src": "recover-deposits"
+              },
+              "stress": {
+                "v": "0.2",
+                "unit": "ratio",
+                "src": "recover-deposits"
+              }
+            },
+            {
+              "id": "reimbursements",
+              "amount": {
+                "v": "22800000.0",
+                "unit": "USD",
+                "src": "reimbursements"
+              },
+              "base": {
+                "v": "0.65",
+                "unit": "ratio",
+                "src": "recover-reimbursements"
+              },
+              "stress": {
+                "v": "0.3",
+                "unit": "ratio",
+                "src": "recover-reimbursements"
+              }
+            },
+            {
+              "id": "other",
+              "amount": {
+                "v": "2600000.0",
+                "unit": "USD",
+                "src": "other"
+              },
+              "base": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-other"
+              },
+              "stress": {
+                "v": "0",
+                "unit": "ratio",
+                "src": "recover-other"
+              }
+            }
+          ],
+          "deductions": {
+            "liabilities": {
+              "base": {
+                "v": "1392300000.0",
+                "unit": "USD",
+                "src": "liabilities"
+              },
+              "stress": {
+                "v": "1392300000.0",
+                "unit": "USD",
+                "src": "liabilities"
+              }
+            },
+            "outside_interests": {
+              "base": {
+                "v": "1400000.0",
+                "unit": "USD",
+                "src": "outside_interests"
+              },
+              "stress": {
+                "v": "1400000.0",
+                "unit": "USD",
+                "src": "outside_interests"
+              }
+            },
+            "preferred": {
+              "base": {
+                "v": "0",
+                "unit": "USD",
+                "src": "preferred"
+              },
+              "stress": {
+                "v": "0",
+                "unit": "USD",
+                "src": "preferred"
+              }
+            },
+            "incremental_tax": {
+              "base": {
+                "v": "0",
+                "unit": "USD",
+                "src": "incremental_tax"
+              },
+              "stress": {
+                "v": "12654000.000",
+                "unit": "USD",
+                "src": "incremental_tax"
+              }
+            },
+            "disposal_cost": {
+              "base": {
+                "v": "25308000.000",
+                "unit": "USD",
+                "src": "disposal_cost"
+              },
+              "stress": {
+                "v": "75924000.000",
+                "unit": "USD",
+                "src": "disposal_cost"
+              }
+            },
+            "cash_burn": {
+              "base": {
+                "v": "27575000.000",
+                "unit": "USD",
+                "src": "cash_burn"
+              },
+              "stress": {
+                "v": "82725000.000",
+                "unit": "USD",
+                "src": "cash_burn"
+              }
+            },
+            "other_claims": {
+              "base": {
+                "v": "5800000.0",
+                "unit": "USD",
+                "src": "other_claims"
+              },
+              "stress": {
+                "v": "23772000.000",
+                "unit": "USD",
+                "src": "other_claims"
+              }
+            }
+          },
+          "open_items": [
+            "缺按地块的可执行现状报价、完工成本、关联方合同强制执行及潜在诉讼结果。",
+            "房地产账面价、订单名义价和少数股东可派现金的差距需要成交与董事会行动验证。"
+          ]
+        }
+      }
+    }
+  ]
+}

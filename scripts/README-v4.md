@@ -24,3 +24,11 @@ A/B 使用清算模板，期后 Item 2.01 暂停试算。C 列示年化 FCF 收�
 python3 -B scripts/screen.py scans/2026-12-01-full/full_review_worksheets.json
 python3 -B scripts/review_shortlist.py --scan-dir scans/2026-12-01-full
 ```
+
+全排雷池终审使用 [396家排雷输入](../scans/2026-12-01-full/review_risk_pool.json)。从原始三层结果重新导出该输入可运行下列命令。本期终审核查45家排雷通过和21家轻度警示，逐家依据见[新增46家报告](../scans/2026-12-01-full/expanded_deep_review.md)。
+
+```sh
+python3 -B scripts/review_shortlist.py --scan-dir scans/2026-12-01-full --export-risk-pool
+python3 -B scripts/review_shortlist.py --scan-dir scans/2026-12-01-full
+python3 -B scripts/screen.py scans/2026-12-01-full/expanded_asset_worksheets.json
+```
