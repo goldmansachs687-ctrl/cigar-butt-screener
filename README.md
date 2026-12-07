@@ -36,6 +36,10 @@ python3 -B -m unittest discover -s tests -v
 
 发起新一期全市场扫描时，选择一个已结束的美股交易日，运行 `python3 -B scripts/daily_scan.py --as-of YYYY-MM-DD --live`。在线取数需要在 `SEC_USER_AGENT` 中填写真实姓名和联系邮箱，并准备可访问的行情数据。离线重跑全市场建池需要本地 SEC 批量快照和行情缓存。 [扫描器、市场建池与跨期比较](scripts/README-v4.md)
 
+## 参与贡献
+
+欢迎报告问题、提出建议或提交改进。 [贡献指南](CONTRIBUTING.md#简体中文)
+
 ## 许可证
 
 项目代码和原创文档采用 [MIT 许可证](LICENSE)。第三方行情与申报文件按各自来源的适用条款使用。
