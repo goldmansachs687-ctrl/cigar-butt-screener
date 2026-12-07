@@ -37,3 +37,7 @@ python3 -B -m unittest discover -s tests -v
 ```
 
 For a new market-wide scan, choose a completed U.S. trading session and run `python3 -B scripts/daily_scan.py --as-of YYYY-MM-DD --live` with the session date. Live SEC requests require your real name and contact email in the `SEC_USER_AGENT` environment variable, and the scan requires access to market data. Rebuilding the full stock universe offline requires local SEC bulk snapshots and a market data cache. [Scanner, universe construction, and comparisons across dates (Chinese)](scripts/README-v4.md)
+
+## License
+
+The project code and original documentation are available under the [MIT License](LICENSE). Third-party market data and filings are subject to any applicable terms of their sources.
